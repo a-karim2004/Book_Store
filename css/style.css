@@ -64,7 +64,7 @@ body{
 
         .nav-links a:hover{
             color: #ff6b6b;
-            text-decoration: block;
+          text-decoration: underline;
 
         }
         
@@ -201,7 +201,7 @@ body{
 }
 
 /* Visible uniquement à 320px maximum */
-@media screen and (max-width: 320px) {
+@media screen and (max-width: 425px) {
     .mobile-320 {
         display: block !important;
        
